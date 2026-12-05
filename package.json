@@ -27,7 +27,7 @@
   },
   "engines": {
     "deCONZ": "2.33.2",
-    "homebridge": "^2.4.0",
+    "homebridge": "^2.5.1",
     "node": "^26||^24||^22"
   },
   "dependencies": {
